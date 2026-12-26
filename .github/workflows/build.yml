@@ -35,7 +35,7 @@ jobs:
         shell: pwsh
         run: .\Build.ps1
       - name: Upload test APK
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: QuietHome-test-apk
           path: dist/QuietHome.apk
